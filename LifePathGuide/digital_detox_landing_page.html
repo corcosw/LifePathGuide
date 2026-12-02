@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Detox by Simon Corcoran | Reclaim Your Time, Attention &amp; Sleep</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#070B12',
+                            900: '#0B111E',
+                            850: '#101829',
+                            800: '#162035',
+                        },
+                        emerald: {
+                            450: '#10B981',
+                            550: '#059669',
+                        },
+                        warm: {
+                            50: '#FAF9F6',
+                            100: '#F3F1EC',
+                            200: '#E6E2D8',
+                        }
+                    },
+                    boxShadow: {
+                        'theatre': '0 25px 70px -15px rgba(16, 185, 129, 0.22), 0 0 0 1px rgba(255, 255, 255, 0.1)',
+                        'whop': '0 20px 50px -12px rgba(11, 17, 30, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Range Slider Styling for Whop-style tactile feel */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+            cursor: pointer;
+        }
+        input[type="range"]::-webkit-slider-runnable-track {
+            height: 8px;
+            border-radius: 999px;
+            background: #E2E8F0;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            height: 22px;
+            width: 22px;
+            border-radius: 50%;
+            background: #059669;
+            border: 3px solid #FFFFFF;
+            box-shadow: 0 2px 8px rgba(5, 150, 105, 0.45);
+            margin-top: -7px;
+            transition: transform 0.15s ease, background-color 0.15s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.12);
+            background: #10B981;
+        }
+        input[type="range"]::-moz-range-track {
+            height: 8px;
+            border-radius: 999px;
+            background: #E2E8F0;
+        }
+        input[type="range"]::-moz-range-thumb {
+            height: 22px;
+            width: 22px;
+            border-radius: 50%;
+            background: #059669;
+            border: 3px solid #FFFFFF;
+            box-shadow: 0 2px 8px rgba(5, 150, 105, 0.45);
+        }
+
+        /* Subtle background grid pattern for hero */
+        .hero-grid {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+    </style>
+</head>
+<body class="bg-warm-50 text-slate-900 font-sans antialiased selection:bg-emerald-500 selection:text-white overflow-x-hidden">
+
+    <!-- STICKY MINIMAL WHOP STOREFRONT HEADER -->
+    <header class="sticky top-0 z-40 bg-obsidian-950/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+            <!-- Brand Badge -->
+            <a href="https://www.lifepathguide.info" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 group">
+                <span class="w-8 h-8 rounded-lg bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center text-emerald-400 font-display font-extrabold text-sm group-hover:bg-emerald-500 group-hover:text-obsidian-950 transition-colors">
+                    DD
+                </span>
+                <span class="font-display font-bold text-xs sm:text-sm tracking-wider text-white uppercase">
+                    SIMON CORCORAN <span class="text-emerald-400 mx-1">&bull;</span> LIFEPATH GUIDE
+                </span>
+            </a>
+
+            <!-- Quick Anchor Links -->
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+                <a href="#video-hook" class="hover:text-emerald-400 transition-colors">Watch Video</a>
+                <a href="#calculator" class="hover:text-emerald-400 transition-colors">Free Calculator</a>
+                <a href="#personalities" class="hover:text-emerald-400 transition-colors">The 7 Personalities</a>
+                <a href="#whats-inside" class="hover:text-emerald-400 transition-colors">What's Inside</a>
+                <a href="#bonus-toolkit" class="hover:text-emerald-400 transition-colors">Bonus Toolkit</a>
+                <a href="#faq" class="hover:text-emerald-400 transition-colors">FAQ</a>
+            </nav>
+
+            <!-- High-Contrast Primary CTA -->
+            <a href="#checkout" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-obsidian-950 font-bold text-xs sm:text-sm shadow-lg shadow-emerald-500/20 transition-all transform hover:-translate-y-0.5">
+                <span>Get Instant Access &mdash; &pound;19</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- SECTION 1: HERO & IMMEDIATE VIDEO HOOK (ABOVE THE FOLD) -->
+    <section id="video-hook" class="relative bg-obsidian-900 hero-grid text-white pt-10 pb-16 sm:pt-14 sm:pb-24 border-b border-white/10">
+        <!-- Ambient Radial Glow -->
+        <div class="pointer-events-none absolute inset-0 overflow-hidden">
+            <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[780px] h-[380px] bg-emerald-500/15 blur-[130px] rounded-full"></div>
+        </div>
+
+        <div class="relative max-w-4xl mx-auto px-4 sm:px-6 text-center">
+            <!-- Eyebrow Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-emerald-400/30 text-emerald-300 text-xs font-bold tracking-wider uppercase mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>220-PAGE PRACTICAL ROADMAP + 6 PRINTABLE &amp; EXCEL BONUS TOOLS</span>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[52px] leading-[1.12] tracking-tight text-white mb-5">
+                Stop Letting Algorithms Rent Space in Your Mind. <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-emerald-400 to-teal-300">Reclaim Your Focus, Sleep &amp; Real-World Presence.</span>
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-300 leading-relaxed mb-8">
+                A practical, neuroscience-backed system to break automatic phone habits&mdash;without throwing away your smartphone or living off-grid. Reclaim <strong class="text-white font-semibold">3.5 to 5.5 hours</strong> of calm, focused life every single day.
+            </p>
+
+            <!-- 16:9 Responsive YouTube Sales Video Theatre Frame -->
+            <div class="max-w-3xl mx-auto">
+                <div class="relative rounded-2xl p-1.5 sm:p-2 bg-gradient-to-b from-white/15 to-white/5 shadow-theatre">
+                    <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-obsidian-950">
+                        <iframe
+                            class="absolute inset-0 w-full h-full"
+                            src="https://www.youtube.com/embed/oh1dZOUPHeU?rel=0"
+                            title="Digital Detox Video Sales Letter"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Direct Fallback Link underneath in case iframe is blocked in preview -->
+                <div class="mt-3 flex flex-wrap items-center justify-center gap-2 text-xs text-slate-400">
+                    <span>Having trouble viewing the embedded player?</span>
+                    <a href="https://youtu.be/oh1dZOUPHeU" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300 font-semibold underline underline-offset-4">
+                        <span>Watch the Digital Detox Video directly on YouTube</span>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Conversion Strip -->
+            <div class="mt-10 pt-8 border-t border-white/10 flex flex-col items-center gap-5">
+                <!-- Price Badge Strip -->
+                <div class="inline-flex flex-wrap items-center justify-center gap-3 px-4 py-2 rounded-2xl bg-white/[0.06] border border-white/15">
+                    <span class="text-slate-400 line-through font-semibold text-base">&pound;49</span>
+                    <span class="font-display font-extrabold text-2xl sm:text-3xl text-emerald-400">&pound;19</span>
+                    <span class="px-2.5 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 font-bold text-xs uppercase tracking-wide">Save &pound;30 (61% Off)</span>
+                    <span class="hidden sm:inline text-slate-500">&bull;</span>
+                    <span class="text-xs text-slate-300">One-time payment &bull; ZIP + PDF + Excel</span>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
+                    <button type="button" onclick="openCheckout()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-obsidian-950 font-display font-extrabold text-base sm:text-lg shadow-xl shadow-emerald-500/25 transition-all transform hover:-translate-y-0.5">
+                        <span>Download Book + 6 Bonuses &mdash; &pound;19</span>
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                    </button>
+                    <a href="#calculator" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold text-sm sm:text-base transition-colors">
+                        <span>Calculate Your Screen Cost</span>
+                    </a>
+                </div>
+
+                <div class="text-xs text-slate-400">
+                    30-Day Money-Back Guarantee &bull; Instant Digital Delivery &bull; iOS &amp; Android Compatible
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5 text-xs sm:text-sm text-slate-300 max-w-3xl w-full pt-2">
+                    <div class="flex items-center justify-center gap-2 bg-white/[0.04] border border-white/10 rounded-xl px-3 py-2.5">
+                        <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                        <span>Instant PDF &amp; Toolkit</span>
+                    </div>
+                    <div class="flex items-center justify-center gap-2 bg-white/[0.04] border border-white/10 rounded-xl px-3 py-2.5">
+                        <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                        <span>52 Focused Chapters</span>
+                    </div>
+                    <div class="flex items-center justify-center gap-2 bg-white/[0.04] border border-white/10 rounded-xl px-3 py-2.5">
+                        <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                        <span>&pound;87 Bonus Stack Free</span>
+                    </div>
+                    <div class="flex items-center justify-center gap-2 bg-white/[0.04] border border-white/10 rounded-xl px-3 py-2.5">
+                        <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                        <span>Zero Anti-Tech Preaching</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE 'LIFETIME DIGITAL PRICE TAG' MINI-CALCULATOR -->
+    <section id="calculator" class="py-16 sm:py-24 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 font-bold text-xs uppercase tracking-wider mb-3">
+                    Chapter 4 &amp; Chapter 29 Interactive Tool
+                </span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight mb-3">
+                    What Is Your Smartphone Actually Costing You?
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Assuming 8 hours of sleep, you have <strong>16 conscious waking hours</strong> each day. Adjust your age, horizon, and daily screen time below to see how much waking life you reclaim.
+                </p>
+            </div>
+
+            <!-- Calculator Card -->
+            <div class="bg-white rounded-3xl border border-slate-200/90 shadow-whop p-6 sm:p-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                    <!-- Left Controls -->
+                    <div class="lg:col-span-5 space-y-5">
+                        <!-- Age & Lifespan Row -->
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                                <div class="flex items-center justify-between mb-1.5">
+                                    <label for="current-age" class="text-xs font-bold text-slate-700">Current Age</label>
+                                    <span id="current-age-badge" class="text-xs font-extrabold text-slate-900">40 yrs</span>
+                                </div>
+                                <input id="current-age" type="range" min="16" max="75" step="1" value="40" class="w-full my-1">
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                                <div class="flex items-center justify-between mb-1.5">
+                                    <label for="lifespan-age" class="text-xs font-bold text-slate-700">Lifespan Goal</label>
+                                    <span id="lifespan-age-badge" class="text-xs font-extrabold text-slate-900">80 yrs</span>
+                                </div>
+                                <input id="lifespan-age" type="range" min="65" max="100" step="1" value="80" class="w-full my-1">
+                            </div>
+                        </div>
+
+                        <!-- Current Daily Screen Time Slider -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+                            <div class="flex items-center justify-between mb-2">
+                                <label for="current-hours" class="text-sm font-bold text-slate-800">Current Daily Screen Time</label>
+                                <span id="current-hours-badge" class="px-3 py-1 rounded-lg bg-rose-100 text-rose-700 font-display font-extrabold text-sm">5.0 hrs/day</span>
+                            </div>
+                            <input id="current-hours" type="range" min="1" max="10" step="0.5" value="5" class="w-full my-2">
+                            <div class="flex justify-between text-xs text-slate-400 font-medium">
+                                <span>1 hr (Light)</span>
+                                <span>5 hrs (Modern Avg)</span>
+                                <span>10 hrs (Heavy)</span>
+                            </div>
+                        </div>
+
+                        <!-- Target Screen Time Slider -->
+                        <div class="p-5 rounded-2xl bg-emerald-50/60 border border-emerald-200/80">
+                            <div class="flex items-center justify-between mb-2">
+                                <label for="target-hours" class="text-sm font-bold text-slate-800">Target Screen Time After Detox</label>
+                                <span id="target-hours-badge" class="px-3 py-1 rounded-lg bg-emerald-600 text-white font-display font-extrabold text-sm">2.0 hrs/day</span>
+                            </div>
+                            <input id="target-hours" type="range" min="0.5" max="6" step="0.5" value="2" class="w-full my-2">
+                            <div class="flex justify-between text-xs text-slate-500 font-medium">
+                                <span>0.5 hr</span>
+                                <span>2 hrs (Intentional)</span>
+                                <span>6 hrs</span>
+                            </div>
+                        </div>
+
+                        <!-- Visual Comparison Bar -->
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2.5">
+                            <div class="flex justify-between text-xs font-bold">
+                                <span class="text-rose-600" id="bar-label-screen">Screen Time: 31.3%</span>
+                                <span class="text-emerald-700" id="bar-label-life">Real-World Life: 68.7%</span>
+                            </div>
+                            <div class="w-full h-3 rounded-full bg-emerald-200 overflow-hidden flex">
+                                <div id="bar-fill-screen" class="bg-rose-500 h-full transition-all duration-200" style="width: 31.25%"></div>
+                                <div id="bar-fill-life" class="bg-emerald-500 h-full transition-all duration-200" style="width: 68.75%"></div>
+                            </div>
+                            <p class="text-[11px] text-slate-500">
+                                *Formula from Chapter 4: Based on 16 conscious waking hours/day across your remaining <span id="remaining-years-label" class="font-semibold text-slate-700">40 years</span>.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right Live Metrics Grid -->
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- Metric 1: % of Waking Life -->
+                        <div class="p-5 rounded-2xl bg-obsidian-900 text-white border border-slate-800 flex flex-col justify-between">
+                            <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Waking Life Spent on Glass</div>
+                            <div id="metric-percent" class="font-display font-extrabold text-3xl sm:text-4xl text-rose-400 my-2">31.3%</div>
+                            <div class="text-xs text-slate-300">Percentage of your 16 conscious waking hours spent staring at a screen.</div>
+                        </div>
+
+                        <!-- Metric 2: Remaining Waking Years Lost -->
+                        <div class="p-5 rounded-2xl bg-obsidian-900 text-white border border-slate-800 flex flex-col justify-between">
+                            <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Remaining Waking Years Lost</div>
+                            <div id="metric-years-lost" class="font-display font-extrabold text-3xl sm:text-4xl text-amber-400 my-2">12.50 yrs</div>
+                            <div id="metric-total-hours" class="text-xs text-slate-300">73,000 full waking hours traded to algorithms &amp; feeds at current pace.</div>
+                        </div>
+
+                        <!-- Metric 3: Annual Hours Reclaimed -->
+                        <div class="p-5 rounded-2xl bg-emerald-600 text-white shadow-lg shadow-emerald-600/20 flex flex-col justify-between">
+                            <div class="text-xs font-bold uppercase tracking-wider text-emerald-100">Annual Hours Reclaimed</div>
+                            <div id="metric-annual-saved" class="font-display font-extrabold text-3xl sm:text-4xl text-white my-2">1,095 hrs</div>
+                            <div class="text-xs text-emerald-50">Pure, uninterrupted hours returned to your real life every year.</div>
+                        </div>
+
+                        <!-- Metric 4: 40-Hour Work Weeks Recovered -->
+                        <div class="p-5 rounded-2xl bg-emerald-50 border-2 border-emerald-500/30 text-slate-900 flex flex-col justify-between">
+                            <div class="text-xs font-bold uppercase tracking-wider text-emerald-800">40-Hr Work Weeks Recovered</div>
+                            <div id="metric-work-weeks" class="font-display font-extrabold text-3xl sm:text-4xl text-emerald-700 my-2">27.4 wks</div>
+                            <div id="metric-years-reclaimed" class="text-xs text-slate-600">Equivalent to <strong>7.50 waking years</strong> reclaimed over your remaining life.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: THE PROBLEM & WHY WILLPOWER FAILS -->
+    <section class="py-16 sm:py-24 px-4 sm:px-6 bg-white border-y border-slate-200/80">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-700 font-bold text-xs uppercase tracking-wider mb-3">
+                    Part One: Understanding The Problem (Chapters 1–4)
+                </span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight mb-4">
+                    Why "Trying Harder" Always Fails Against a $1,000 Slot Machine
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                    If you plan to check one message and wake up 45 minutes later mid-scroll, you do not have a character flaw. You are fighting world-class behavioural engineers using finite willpower.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Card 1 -->
+                <div class="rounded-3xl bg-warm-50 border border-slate-200/90 p-7 sm:p-8 flex flex-col justify-between hover:border-emerald-500/40 transition-colors">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-obsidian-900 text-emerald-400 flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                        </div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1.5">Chapter 2 &bull; Extended Mind</div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-3">The Invisible Addiction &amp; Nomophobia</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Because your phone holds your maps, banking, and family chats, dependency disguises itself as modern necessity. The average user touches their screen <strong>2,600+ times a day</strong>—treating the device like an external lobe of their brain.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200/80 text-xs font-semibold text-slate-700">
+                        Result: Panic when separated &amp; zero resistance gap between boredom and unlock.
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="rounded-3xl bg-warm-50 border border-slate-200/90 p-7 sm:p-8 flex flex-col justify-between hover:border-emerald-500/40 transition-colors">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-obsidian-900 text-emerald-400 flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1.5">Chapter 3 &bull; Neurochemistry</div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-3">The Dopamine Trap &amp; Variable Rewards</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Pull-to-refresh feeds operate on B.F. Skinner's variable ratio schedule, while bright red badges hijack your primitive <strong>Orienting Reflex</strong>. When you finally put the phone down, dopamine plunges below baseline—triggering immediate restlessness.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200/80 text-xs font-semibold text-slate-700">
+                        Result: Compulsive re-checking to escape the temporary "Dopamine Deficit Valley."
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="rounded-3xl bg-warm-50 border border-slate-200/90 p-7 sm:p-8 flex flex-col justify-between hover:border-emerald-500/40 transition-colors">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-obsidian-900 text-emerald-400 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                    </div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1.5">Chapter 2 &bull; Extended Mind</div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">The Invisible Addiction &amp; Nomophobia</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Because your phone holds your maps, banking, and family chats, dependency disguises itself as modern necessity. The average user touches their screen <strong>2,600+ times a day</strong>&mdash;treating the device like an external lobe of their brain.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-200/80 text-xs font-semibold text-slate-700">
+                    Result: Panic when separated &amp; zero resistance gap between boredom and unlock.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: INTERACTIVE 'DISCOVER YOUR PHONE PERSONALITY' EXPLORER -->
+    <section id="personalities" class="py-16 sm:py-24 px-4 sm:px-6 bg-obsidian-900 text-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 font-bold text-xs uppercase tracking-wider mb-3">
+                    Chapters 5–8 Diagnostic Framework
+                </span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white tracking-tight mb-4">
+                    Discover Your Dominant Phone Personality
+                </h2>
+                <p class="text-slate-300 text-base">
+                    Generic screen-time advice fails because two people can log 4 hours a day for completely different psychological reasons. Select an archetype below to inspect its Core Trap and Tailored Friction Strategy:
+                </p>
+            </div>
+
+            <!-- 7 Archetype Pills -->
+            <div id="archetype-tabs" class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-8">
+                <!-- Populated by JS -->
+            </div>
+
+            <!-- Active Archetype Detail Card -->
+            <div id="archetype-display" class="bg-obsidian-850 border border-white/15 rounded-3xl p-6 sm:p-10 shadow-2xl transition-all">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: INSIDE THE 4-PART, 52-CHAPTER ROADMAP -->
+    <section id="whats-inside" class="py-16 sm:py-24 px-4 sm:px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 font-bold text-xs uppercase tracking-wider mb-3">
+                    Complete 220-Page Curriculum
+                </span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight mb-3">
+                    Inside the 4-Part, 52-Chapter Roadmap
+                </h2>
+                <p class="text-slate-600 text-base">
+                    Organized into crisp, standalone chapters you can read cover-to-cover or jump straight into the protocol you need tonight.
+                </p>
+            </div>
+
+            <div class="space-y-4" id="curriculum-accordion">
+                <!-- Part 1 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button type="button" class="accordion-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors" aria-expanded="true">
+                        <div>
+                            <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-600 mb-1">Part One &bull; Chapters 1–4</div>
+                            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900">Understanding the Problem: Making the Invisible Visible</h3>
+                        </div>
+                        <span class="w-9 h-9 rounded-xl bg-slate-100 flex items-center justify-center text-slate-700 shrink-0 transition-transform duration-200 rotate-180">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </span>
+                    </button>
+                    <div class="accordion-content px-6 pb-6 pt-1 border-t border-slate-100 text-sm text-slate-600 space-y-2.5">
+                        <p><strong class="text-slate-900">Chapter 1 — Why This Book Matters:</strong> Shifting from reactive consumption to intentional agency without abandoning modern tools.</p>
+                        <p><strong class="text-slate-900">Chapter 2 — The Invisible Addiction:</strong> Extended Mind Thesis, Nomophobia, Phantom Vibrations, and the 10-Point Digital Dependency Audit.</p>
+                        <p><strong class="text-slate-900">Chapter 3 — The Dopamine Trap:</strong> Anticipation neurochemistry, infinite scroll stopping-cue removal, and surviving the 20-minute Dopamine Deficit Drop.</p>
+                        <p><strong class="text-slate-900">Chapter 4 — The Hidden Cost:</strong> Quantifying Attention Residue, cortisol surges, upward social comparison, and your 60-Year Lifetime Digital Price Tag.</p>
+                    </div>
+                </div>
+
+                <!-- Part 2 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button type="button" class="accordion-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors" aria-expanded="false">
+                        <div>
+                            <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-600 mb-1">Part Two &bull; Chapters 5–25</div>
+                            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900">Breaking Automatic Habits: Choice Architecture &amp; Day One</h3>
+                        </div>
+                        <span class="w-9 h-9 rounded-xl bg-slate-100 flex items-center justify-center text-slate-700 shrink-0 transition-transform duration-200">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </span>
+                    </button>
+                    <div class="accordion-content hidden px-6 pb-6 pt-1 border-t border-slate-100 text-sm text-slate-600 space-y-2.5">
+                        <p><strong class="text-slate-900">Chapters 5–8 — Discover Your Phone Personality:</strong> Diagnostic scoring for The Scroller, Checker, Worker, Escapist, Performer, Pleaser, and Multitasker.</p>
+                        <p><strong class="text-slate-900">Chapters 9–13 — Understanding Your 6 Internal Triggers:</strong> How Boredom, Stress, Loneliness, Habit, Procrastination, and Emotional Avoidance ignite checking loops.</p>
+                        <p><strong class="text-slate-900">Chapters 14–18 — Rewire Your Environment &amp; Interrupt the Loop:</strong> Pure-Utility Home Screens, Grayscale mode, Search-Only execution, Urge Surfing, and the 10-Second Pause.</p>
+                        <p><strong class="text-slate-900">Chapters 19–25 — The First 24 Hours:</strong> Hour-by-hour operational playbook for Morning, Work, Commute, Sacred Table meals, and Unplugged Evening Wind-Down.</p>
+                    </div>
+                </div>
+
+                <!-- Part 3 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button type="button" class="accordion-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors" aria-expanded="false">
+                        <div>
+                            <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-600 mb-1">Part Three &bull; Chapters 26–43</div>
+                            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900">Rebuilding Healthy Habits: Deep Work, Sleep &amp; Presence</h3>
+                        </div>
+                        <span class="w-9 h-9 rounded-xl bg-slate-100 flex items-center justify-center text-slate-700 shrink-0 transition-transform duration-200">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </span>
+                    </button>
+                    <div class="accordion-content hidden px-6 pb-6 pt-1 border-t border-slate-100 text-sm text-slate-600 space-y-2.5">
+                        <p><strong class="text-slate-900">Chapters 26–30 — Winning Back Your Attention &amp; Time:</strong> The 4-Week Focus Ladder, Friction Notepad, Screen-Time Audits, Time-Blocking, and AM/PM Daily Reset Routines.</p>
+                        <p><strong class="text-slate-900">Chapters 31–36 — Better Sleep, Better Brain:</strong> Circadian blue-light protection, the 4-Pillar Evening Sanctuary, and the step-by-step 30-Minute Bedtime Reset Protocol.</p>
+                        <p><strong class="text-slate-900">Chapters 37–43 — Relationships Beyond the Screen:</strong> Eliminating Phubbing, Serve-and-Return parenting presence, Active Listening, and 4 practical Connection Challenges.</p>
+                    </div>
+                </div>
+
+                <!-- Part 4 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button type="button" class="accordion-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors" aria-expanded="false">
+                        <div>
+                            <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-600 mb-1">Part Four &bull; Chapters 44–52</div>
+                            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900">Creating a Sustainable Digital Life &amp; 30-Day Reset</h3>
+                        </div>
+                        <span class="w-9 h-9 rounded-xl bg-slate-100 flex items-center justify-center text-slate-700 shrink-0 transition-transform duration-200">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </span>
+                    </button>
+                    <div class="accordion-content hidden px-6 pb-6 pt-1 border-t border-slate-100 text-sm text-slate-600 space-y-2.5">
+                        <p><strong class="text-slate-900">Chapters 44–48 — Social Media on Your Terms:</strong> Environmental feed sanitation, Desktop-Only rules, Post-and-Walk-Away protocol, and neutralizing Relative Deprivation.</p>
+                        <p><strong class="text-slate-900">Chapter 49 — Building Your Personal Digital Philosophy:</strong> Translating values into binary rules (Phone-Free Sundays, Digital Sabbath) and signing your Digital Manifesto.</p>
+                        <p><strong class="text-slate-900">Chapters 50–52 — The 30-Day Digital Reset:</strong> Complete 4-week progressive roadmap (Awareness &rarr; Reduction &rarr; Replacement &rarr; Integration) to reclaim ~985+ hours/year.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: THE 6-PIECE BONUS COMPANION TOOLKIT STACK -->
+    <section id="bonus-toolkit" class="py-16 sm:py-24 px-4 sm:px-6 bg-white border-y border-slate-200/80">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-500/15 text-emerald-800 font-extrabold text-xs uppercase tracking-wider mb-3">
+                    &pound;87 Total Value &bull; Included FREE With Your &pound;19 Order
+                </span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight mb-4">
+                    The 6-Piece Digital Detox Companion Toolkit
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    You shouldn't have to use your phone to track your phone detox. Every copy includes all <strong>6 downloadable spreadsheets, printable PDF field logs, cut-out desk cards, and boundary scripts</strong> ready to use immediately.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Bonus 1 -->
+                <div class="rounded-3xl bg-warm-50 border border-slate-200/90 p-6 sm:p-7 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold text-xs">BONUS #1 &bull; &pound;19 VALUE</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-200/80 text-slate-700 font-mono font-semibold text-xs">EXCEL (.XLSX)</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Interactive Lifetime Price Tag &amp; 30-Day Reset Dashboard</h3>
+                        <p class="text-xs font-semibold text-emerald-700 mb-3">Ties to Chapters 4, 35 &amp; 50</p>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>Automated 60-year screen-time cost calculator with embedded visual impact charts.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>30-Day Reset &amp; 7-Day Sleep Log with auto-calculated compliance KPIs.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bonus 2 -->
+                <div class="rounded-3xl bg-warm-50 border border-slate-200/90 p-6 sm:p-7 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold text-xs">BONUS #2 &bull; &pound;17 VALUE</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-200/80 text-slate-700 font-mono font-semibold text-xs">PRINTABLE PDF</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-2">The Complete Printable Action Workbook</h3>
+                        <p class="text-xs font-semibold text-emerald-700 mb-3">Ties to Chapters 2, 16, 19, 29, 42 &amp; 48</p>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>Clean, printer-friendly editions of the 10-Point Dependency Audit &amp; Environment Redesign Checklist.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>Includes Time-Reclamation Master Plan, Relational Audit &amp; Day One Reflection Log.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bonus 3 -->
+                <div class="rounded-3xl bg-warm-50 border border-slate-200/90 p-6 sm:p-7 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold text-xs">BONUS #3 &bull; &pound;12 VALUE</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-200/80 text-slate-700 font-mono font-semibold text-xs">PRINTABLE PDF</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Trigger &amp; Habit Loop Pocket Field Log</h3>
+                        <p class="text-xs font-semibold text-emerald-700 mb-3">Ties to Chapters 9 &amp; 18</p>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>Offline 3-Day Trigger Observation table to catch internal emotional cues before unlocking.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>2 Habit Loop Intervention Blueprints + Quick-Reference Somatic Reset Menu.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bonus 4 -->
+                <div class="rounded-3xl bg-warm-50 border border-slate-200/90 p-6 sm:p-7 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold text-xs">BONUS #4 &bull; &pound;15 VALUE</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-200/80 text-slate-700 font-mono font-semibold text-xs">PRINTABLE PDF</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-2">7 Phone Personalities: Diagnostic &amp; Cut-Out Action Cards</h3>
+                        <p class="text-xs font-semibold text-emerald-700 mb-3">Ties to Chapters 5–8</p>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>Rapid 28-point scoring sheet to pinpoint your primary and secondary archetypes.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>7 individual desk-ready cut-out cards detailing your exact friction &amp; replacement rules.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bonus 5 -->
+                <div class="rounded-3xl bg-warm-50 border border-slate-200/90 p-6 sm:p-7 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold text-xs">BONUS #5 &bull; &pound;14 VALUE</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-200/80 text-slate-700 font-mono font-semibold text-xs">PRINTABLE PDF</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Personal Digital Manifesto &amp; Tactile Home Printables</h3>
+                        <p class="text-xs font-semibold text-emerald-700 mb-3">Ties to Chapters 20, 26, 33 &amp; 49</p>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>Frame-ready Personal Digital Manifesto certificate to sign &amp; display.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>Cut-out Friction Notepads, Dining Table Tent, 30-Min Bedtime Bookmark &amp; Urge Pocket Card.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bonus 6 -->
+                <div class="rounded-3xl bg-warm-50 border border-slate-200/90 p-6 sm:p-7 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold text-xs">BONUS #6 &bull; &pound;10 VALUE</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-200/80 text-slate-700 font-mono font-semibold text-xs">SCRIPTS &amp; AUDIO PDF</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Boundary Communication Scripts &amp; Offline Audio Guides</h3>
+                        <p class="text-xs font-semibold text-emerald-700 mb-3">Ties to Chapters 8, 19, 26, 40 &amp; 49</p>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>5 copy-and-paste text/email auto-responders for batch checking, after-hours &amp; Digital Sabbaths.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">&bull;</span>
+                                <span>2 word-for-word scripts for recording offline 3-Minute Breath &amp; Urge Surfing audio tracks.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: WHOP-STYLE OFFER BOX & CHECKOUT CARD -->
+    <section id="checkout" class="py-16 sm:py-24 px-4 sm:px-6 bg-obsidian-950 text-white relative overflow-hidden">
+        <div class="pointer-events-none absolute inset-0">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-emerald-500/15 blur-[140px] rounded-full"></div>
+        </div>
+
+        <div class="relative max-w-4xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 font-bold text-xs uppercase tracking-wider mb-3">
+                    Instant Digital Access &bull; One-Time Payment
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-white tracking-tight">
+                    Start Your 30-Day Digital Reset Today
+                </h2>
+            </div>
+
+            <!-- Whop Storefront Offer Card -->
+            <div class="rounded-3xl bg-obsidian-900 border-2 border-emerald-500/50 shadow-2xl overflow-hidden">
+                <!-- Top Banner -->
+                <div class="bg-gradient-to-r from-emerald-600 to-teal-600 px-6 py-3 text-center text-xs sm:text-sm font-extrabold tracking-wide uppercase text-white">
+                    Complete Bundle: 220-Page Digital Detox eBook (&pound;27 Value) + 6 Companion Tools (&pound;87 Value)
+                </div>
+
+                <div class="p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Left Deliverables Checklist -->
+                    <div class="lg:col-span-7 space-y-4">
+                        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white">
+                            Digital Detox: Complete Edition
+                        </h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Everything you need to break automatic checking loops, reclaim 3.5+ hours a day, restore deep sleep, and be 100% present with the people who matter most.
+                        </p>
+
+                        <ul class="space-y-3 pt-2 text-sm text-slate-200">
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                </span>
+                                <span><strong>Digital Detox 220-Page eBook PDF (&pound;27 Value)</strong> &mdash; 4 Parts, 52 focused chapters &amp; visual diagrams</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                </span>
+                                <span><strong>Bonus #1 (&pound;19 Value):</strong> Interactive Lifetime Price Tag &amp; 30-Day Reset Tracker (<code>.xlsx</code>)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                </span>
+                                <span><strong>Bonus #2 (&pound;17 Value):</strong> Complete Printable Action Workbook (Audits, Checklists &amp; Plans)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                </span>
+                                <span><strong>Bonus #3 (&pound;12 Value):</strong> Trigger &amp; Habit Loop Pocket Field Log + Somatic Reset Menu</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                </span>
+                                <span><strong>Bonus #4 (&pound;15 Value):</strong> 7 Phone Personalities Diagnostic &amp; Cut-Out Desk Action Cards</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                </span>
+                                <span><strong>Bonuses #5 &amp; #6 (&pound;24 Value):</strong> Digital Manifesto, Tactile Home Cut-Outs, Boundary Scripts &amp; Audio Guides</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Right Pricing & Whop Checkout Box -->
+                    <div class="lg:col-span-5 bg-obsidian-950 rounded-2xl border border-white/10 p-6 sm:p-7 text-center flex flex-col justify-between">
+                        <div>
+                            <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Total Value &pound;114 &bull; Launch Offer</div>
+                            <div class="flex items-baseline justify-center gap-2.5 my-2">
+                                <span class="text-slate-500 line-through text-xl font-semibold">&pound;49</span>
+                                <span class="font-display font-extrabold text-5xl text-white">&pound;19</span>
+                                <span class="text-xs font-semibold text-emerald-400 uppercase">GBP</span>
+                            </div>
+                            <div class="inline-block px-2.5 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 font-bold text-xs mb-5">
+                                You Save &pound;30 (61% Off)
+                            </div>
+
+                            <button id="open-checkout-modal" type="button" class="w-full py-4 px-6 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-obsidian-950 font-display font-extrabold text-base sm:text-lg shadow-lg shadow-emerald-500/25 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                                <span>Get Instant Access &mdash; &pound;19</span>
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                            </button>
+
+                            <div class="mt-4 flex items-center justify-center gap-2 text-xs text-slate-400">
+                                <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                                <span>Instant ZIP &amp; PDF delivery immediately after checkout</span>
+                            </div>
+                        </div>
+
+                        <!-- 30-Day Guarantee Badge -->
+                        <div class="mt-6 pt-5 border-t border-white/10 flex items-center gap-3 text-left">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold text-white">30-Day "Reclaim Your Time" Guarantee</div>
+                                <div class="text-xs text-slate-400 leading-snug">Try the 30-Day Reset risk-free. If you don't reclaim hours of calm focus, get a full &pound;19 refund.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTHOR BIO & FAQ SECTION -->
+    <section id="faq" class="py-16 sm:py-24 px-4 sm:px-6 max-w-5xl mx-auto">
+        <!-- About the Author -->
+        <div class="bg-white rounded-3xl border border-slate-200/90 p-7 sm:p-10 shadow-sm mb-16">
+            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-obsidian-900 text-emerald-400 font-display font-extrabold text-2xl sm:text-3xl flex items-center justify-center shrink-0 border border-emerald-500/30">
+                    SC
+                </div>
+                <div>
+                    <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 mb-1">About The Author</div>
+                    <h3 class="font-display font-extrabold text-2xl text-slate-900 mb-2">Simon Corcoran</h3>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Simon Corcoran writes practical, grounded blueprints for reclaiming human focus, energy, and presence in a hyper-connected world. Rather than preaching extreme anti-technology isolation or relying on fragile willpower, his work blends behavioural architecture, circadian science, and simple offline systems so modern professionals, parents, and creators can make technology serve their life&mdash;instead of stealing it. Explore more guides at <a href="https://www.lifepathguide.info" target="_blank" rel="noopener noreferrer" class="text-emerald-700 font-semibold underline underline-offset-2 hover:text-emerald-600">www.lifepathguide.info</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 tracking-tight mb-2">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">Clear answers before you begin your 30-Day Reset.</p>
+            </div>
+
+            <div class="space-y-3" id="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                    <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-slate-900 text-base hover:bg-slate-50 transition-colors" aria-expanded="false">
+                        <span>Do I have to delete my social media or quit my smartphone?</span>
+                        <svg class="w-5 h-5 text-slate-500 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 pt-1 text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                        Not at all. As Chapter 1 makes clear, this is not an anti-technology manifesto. Smartphones are extraordinary utilities for navigation, banking, work, and staying in touch. The goal is to strip away mindless algorithmic traps and redesign your environment so you use your phone intentionally&mdash;on your terms&mdash;rather than reflexively.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                    <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-slate-900 text-base hover:bg-slate-50 transition-colors" aria-expanded="false">
+                        <span>Does this work for both iPhone (iOS) and Android in the UK &amp; worldwide?</span>
+                        <svg class="w-5 h-5 text-slate-500 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 pt-1 text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                        Yes. Every walkthrough includes clear step-by-step instructions for both Apple iOS (Screen Time, Focus Filters, Colour Filters) and Android (Digital Wellbeing, Bedtime Mode, Monochrome), and all printable workbooks are formatted to print cleanly on standard A4 and US Letter paper.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                    <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-slate-900 text-base hover:bg-slate-50 transition-colors" aria-expanded="false">
+                        <span>How is this different from generic screen-time tips?</span>
+                        <svg class="w-5 h-5 text-slate-500 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 pt-1 text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                        Most advice tells you to "set an app timer" (which you bypass in two seconds). <em>Digital Detox</em> diagnoses your exact psychological archetype (The Scroller, Checker, Worker, Escapist, Performer, Pleaser, or Multitasker), maps your 6 internal emotional triggers, and replaces willpower with physical choice architecture and a progressive 4-week habit replacement system.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                    <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-slate-900 text-base hover:bg-slate-50 transition-colors" aria-expanded="false">
+                        <span>What file formats are included in my instant download?</span>
+                        <svg class="w-5 h-5 text-slate-500 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 pt-1 text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                        Immediately upon checkout, you receive the complete 220-page <em>Digital Detox</em> eBook (high-resolution PDF readable on any tablet, laptop, e-reader, or phone) plus the 6-Piece Companion Toolkit ZIP containing the interactive Excel/Google Sheets calculator &amp; tracker (<code>.xlsx</code>) and 5 printer-ready PDF workbooks, cut-out cards, and boundary script sheets.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-obsidian-950 text-slate-400 border-t border-white/10 py-10 px-4 sm:px-6 text-center text-xs sm:text-sm">
+        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <a href="https://www.lifepathguide.info" target="_blank" rel="noopener noreferrer" class="font-display font-bold text-white hover:text-emerald-400 transition-colors">
+                SIMON CORCORAN <span class="text-emerald-400">&bull;</span> WWW.LIFEPATHGUIDE.INFO
+            </a>
+            <div>
+                &copy; 2026 Simon Corcoran. All rights reserved. First Edition.
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="#video-hook" class="hover:text-white transition-colors">Video</a>
+                <a href="#calculator" class="hover:text-white transition-colors">Calculator</a>
+                <a href="#checkout" class="text-emerald-400 hover:text-emerald-300 font-semibold transition-colors">Get Access (&pound;19)</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE WHOP-STYLE CHECKOUT / ORDER PREVIEW MODAL -->
+    <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/80 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative animate-fadeIn">
+            <button id="close-checkout-modal" type="button" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 font-bold text-xs uppercase mb-3">
+                Whop Instant Storefront Checkout
+            </div>
+            <h3 class="font-display font-extrabold text-2xl text-slate-900 mb-1">Digital Detox Complete Bundle</h3>
+            <p class="text-sm text-slate-500 mb-5">220-Page eBook PDF + 6-Piece Companion Toolkit</p>
+
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 mb-5 space-y-2 text-sm">
+                <div class="flex justify-between">
+                    <span class="text-slate-600">Digital Detox eBook (220 Pages)</span>
+                    <span class="font-semibold text-slate-900">&pound;19.00</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-slate-600">6-Piece Bonus Toolkit ZIP</span>
+                    <span class="font-bold text-emerald-600">FREE (&pound;87 Value)</span>
+                </div>
+                <div class="flex justify-between text-xs text-slate-500">
+                    <span>Launch Discount Applied</span>
+                    <span class="font-semibold text-emerald-700">-&pound;30.00 (61% Off &pound;49 RRP)</span>
+                </div>
+                <div class="pt-2 border-t border-slate-200 flex justify-between font-display font-extrabold text-base text-slate-900">
+                    <span>Total Due Today</span>
+                    <span>&pound;19.00 GBP</span>
+                </div>
+            </div>
+
+            <form id="checkout-form" class="space-y-4">
+                <div>
+                    <label for="buyer-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Delivery Email Address</label>
+                    <input id="buyer-email" type="email" required placeholder="you@example.co.uk" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 text-sm">
+                </div>
+                <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-display font-extrabold text-base shadow-lg shadow-emerald-600/25 transition-all">
+                    Complete Instant Access &mdash; &pound;19 &rarr;
+                </button>
+            </form>
+
+            <div id="checkout-confirmation" class="hidden mt-4 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm">
+                <div class="font-bold mb-1">Order Preview Confirmed (&pound;19.00 GBP)!</div>
+                <p class="text-xs leading-relaxed text-emerald-800">
+                    Connect this button directly to your live Whop checkout URL (e.g. <code>whop.com/checkout/...</code>) to deliver the 220-page PDF and 6-file Bonus Toolkit automatically.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // --- 1. INTERACTIVE LIFETIME DIGITAL PRICE TAG CALCULATOR ---
+        const ageSlider = document.getElementById('current-age');
+        const lifespanSlider = document.getElementById('lifespan-age');
+        const ageBadge = document.getElementById('current-age-badge');
+        const lifespanBadge = document.getElementById('lifespan-age-badge');
+        const remainingYearsLabel = document.getElementById('remaining-years-label');
+
+        const currentSlider = document.getElementById('current-hours');
+        const targetSlider = document.getElementById('target-hours');
+        const currentBadge = document.getElementById('current-hours-badge');
+        const targetBadge = document.getElementById('target-hours-badge');
+
+        const barLabelScreen = document.getElementById('bar-label-screen');
+        const barLabelLife = document.getElementById('bar-label-life');
+        const barFillScreen = document.getElementById('bar-fill-screen');
+        const barFillLife = document.getElementById('bar-fill-life');
+
+        const metricPercent = document.getElementById('metric-percent');
+        const metricYearsLost = document.getElementById('metric-years-lost');
+        const metricTotalHours = document.getElementById('metric-total-hours');
+        const metricAnnualSaved = document.getElementById('metric-annual-saved');
+        const metricWorkWeeks = document.getElementById('metric-work-weeks');
+        const metricYearsReclaimed = document.getElementById('metric-years-reclaimed');
+
+        function updateCalculator() {
+            let currentAge = parseInt(ageSlider.value, 10);
+            let lifespanAge = parseInt(lifespanSlider.value, 10);
+            if (lifespanAge <= currentAge) {
+                lifespanAge = currentAge + 5;
+                lifespanSlider.value = lifespanAge;
+            }
+            const remainingYears = lifespanAge - currentAge;
+
+            let currentHrs = parseFloat(currentSlider.value);
+            let targetHrs = parseFloat(targetSlider.value);
+
+            // Ensure target does not exceed current
+            if (targetHrs >= currentHrs) {
+                targetHrs = Math.max(0.5, currentHrs - 0.5);
+                targetSlider.value = targetHrs;
+            }
+
+            ageBadge.textContent = `${currentAge} yrs`;
+            lifespanBadge.textContent = `${lifespanAge} yrs`;
+            remainingYearsLabel.textContent = `${remainingYears} years`;
+            currentBadge.textContent = `${currentHrs.toFixed(1)} hrs/day`;
+            targetBadge.textContent = `${targetHrs.toFixed(1)} hrs/day`;
+
+            // Chapter 4 Formulas (16 waking hours/day across remaining years)
+            const wakingPct = (currentHrs / 16) * 100;
+            const realLifePct = Math.max(0, 100 - wakingPct);
+            const totalHoursHorizon = currentHrs * 365 * remainingYears;
+            const wakingYearsLost = (currentHrs / 16) * remainingYears;
+
+            const dailySaved = Math.max(0, currentHrs - targetHrs);
+            const annualHoursSaved = dailySaved * 365;
+            const workWeeksSaved = annualHoursSaved / 40;
+            const wakingYearsReclaimed = (dailySaved / 16) * remainingYears;
+
+            barLabelScreen.textContent = `Screen Time: ${wakingPct.toFixed(1)}%`;
+            barLabelLife.textContent = `Real-World Life: ${realLifePct.toFixed(1)}%`;
+            barFillScreen.style.width = `${Math.min(100, wakingPct)}%`;
+            barFillLife.style.width = `${realLifePct}%`;
+
+            metricPercent.textContent = `${wakingPct.toFixed(1)}%`;
+            metricYearsLost.textContent = `${wakingYearsLost.toFixed(2)} yrs`;
+            metricTotalHours.textContent = `${Math.round(totalHoursHorizon).toLocaleString()} full waking hours traded to algorithms & feeds over ${remainingYears} yrs.`;
+            metricAnnualSaved.textContent = `${Math.round(annualHoursSaved).toLocaleString()} hrs`;
+            metricWorkWeeks.textContent = `${workWeeksSaved.toFixed(1)} wks`;
+            metricYearsReclaimed.innerHTML = `Equivalent to <strong>${wakingYearsReclaimed.toFixed(2)} waking years</strong> reclaimed over your remaining life.`;
+        }
+
+        ageSlider.addEventListener('input', updateCalculator);
+        lifespanSlider.addEventListener('input', updateCalculator);
+        currentSlider.addEventListener('input', updateCalculator);
+        targetSlider.addEventListener('input', updateCalculator);
+        updateCalculator();
+
+        // --- 2. INTERACTIVE '7 PHONE PERSONALITIES' EXPLORER ---
+        const personalities = [
+            {
+                id: 'scroller',
+                name: '1. The Scroller',
+                quote: '"I just started looking at one video, and suddenly 45 minutes vanished."',
+                motivation: 'Seeks passive stimulation, novelty, and low-effort entertainment during transitional downtime.',
+                trap: 'Enters a visual trance on infinite short-form feeds (Reels, TikTok, Shorts), suffering severe time distortion and sharp post-scroll dopamine crashes.',
+                strategy: 'Delete short-form video apps from your mobile phone, enable Monochrome/Grayscale display mode to strip visual dopamine cues, and place a physical book on your couch and nightstand.'
+            },
+            {
+                id: 'checker',
+                name: '2. The Checker',
+                quote: '"I just need to make sure I haven\'t missed anything important."',
+                motivation: 'Driven by hyper-vigilance, environmental monitoring, and Fear of Missing Out (FOMO).',
+                trap: 'Picks up the phone 80 to 150+ times daily for micro-checks under 30 seconds, keeping the nervous system on high alert and generating perpetual attention residue.',
+                strategy: 'Turn off ALL non-human notifications and red icon badges, hide frequently checked apps inside secondary folders using Search-Only execution, and batch checks into three 10-minute windows.'
+            },
+            {
+                id: 'worker',
+                name: '3. The Worker',
+                quote: '"I\'m not playing around; I\'m managing my life and staying on top of my responsibilities."',
+                motivation: 'Strong work ethic and professional drive—disguising screen reliance under the banner of productivity and obligation.',
+                trap: 'Erases all boundaries between career labour and personal rest, replying to Slack or emails during family dinners and late evenings until chronic burnout sets in.',
+                strategy: 'Remove Slack, Teams, and work email from your personal handheld device, enforce a hard 6:00 PM to 8:30 AM notification cutoff, and treat off-duty recovery as a strategic performance requirement.'
+            },
+            {
+                id: 'escapist',
+                name: '4. The Escapist',
+                quote: '"Life feels heavy right now; I just want to turn my brain off for a little while."',
+                motivation: 'Uses the smartphone as a portable digital analgesic to numb stress, sadness, anxiety, or daunting tasks.',
+                trap: 'Suppresses uncomfortable emotions instead of processing them—allowing real-world tasks and stress to accumulate while weakening emotional resilience.',
+                strategy: 'Place OS time limits on top numbing apps (passcode held by a trusted partner), enforce the 10-Minute Emotion Buffer Rule before touching a screen, and use somatic resets like silent walks or breathwork.'
+            },
+            {
+                id: 'performer',
+                name: '5. The Performer',
+                quote: '"I wonder how my post is doing? Did people like it?"',
+                motivation: 'Anchored in creative self-expression, community recognition, and curating a public identity.',
+                trap: 'Outsources self-worth to volatile algorithmic metrics (likes, views, shares) and filters real-world moments through shareability rather than living them directly.',
+                strategy: 'Restrict social media posting to a stationary desktop browser, adopt the mandatory 2-Hour Post-and-Walk-Away Rule, and practice 7 days of private, unshared documentation.'
+            },
+            {
+                id: 'pleaser',
+                name: '6. The Pleaser',
+                quote: '"I don\'t want anyone to feel ignored or think I\'m being rude."',
+                motivation: 'Deep empathy, relational loyalty, and conflict avoidance—wanting to care for others promptly.',
+                trap: 'Allows incoming pings and unread message badges to dictate their schedule, interrupting deep focus and real-world conversations out of guilt.',
+                strategy: 'Disable read receipts and typing indicators, filter Do Not Disturb to allow calls only from emergency VIP family contacts, and use clear batch-checking status messages.'
+            },
+            {
+                id: 'multitasker',
+                name: '7. The Multitasker',
+                quote: '"Why just do one thing when I can do three things at the same time?"',
+                motivation: 'High cognitive energy and obsession with efficiency—feeling that quiet, single-channel moments are "wasted time."',
+                trap: 'Layers podcasts, TV, and scrolling over every physical activity, burning through mental glucose via rapid context switching and losing the capacity for stillness.',
+                strategy: 'Enforce a strict Single-Screen Policy in living spaces, perform daily physical chores (dishes, walking) in total silence, and rebuild stamina with 15-minute single-tasking sprints.'
+            }
+        ];
+
+        const tabsContainer = document.getElementById('archetype-tabs');
+        const displayContainer = document.getElementById('archetype-display');
+
+        function renderPersonality(selectedId) {
+            // Render buttons
+            tabsContainer.innerHTML = personalities.map(p => {
+                const isActive = p.id === selectedId;
+                return `
+                    <button type="button" data-id="${p.id}" class="archetype-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all ${
+                        isActive
+                            ? 'bg-emerald-500 text-obsidian-950 shadow-lg shadow-emerald-500/25 scale-105'
+                            : 'bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10'
+                    }">
+                        ${p.name}
+                    </button>
+                `;
+            }).join('');
+
+            // Render active card
+            const active = personalities.find(p => p.id === selectedId) || personalities[0];
+            displayContainer.innerHTML = `
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+                    <div class="lg:col-span-5 border-b lg:border-b-0 lg:border-r border-white/10 pb-6 lg:pb-0 lg:pr-8">
+                        <span class="inline-block px-3 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 text-xs font-bold uppercase tracking-wider mb-3">
+                            Archetype Profile
+                        </span>
+                        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-3">${active.name}</h3>
+                        <blockquote class="p-4 rounded-2xl bg-obsidian-950/80 border-l-4 border-emerald-400 italic text-slate-200 text-sm sm:text-base leading-relaxed">
+                            ${active.quote}
+                        </blockquote>
+                    </div>
+                    <div class="lg:col-span-7 space-y-5">
+                        <div>
+                            <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Core Motivation</div>
+                            <p class="text-slate-200 text-sm sm:text-base leading-relaxed">${active.motivation}</p>
+                        </div>
+                        <div>
+                            <div class="text-xs font-bold uppercase tracking-wider text-rose-400 mb-1">The Hidden Trap</div>
+                            <p class="text-slate-200 text-sm sm:text-base leading-relaxed">${active.trap}</p>
+                        </div>
+                        <div class="p-4 sm:p-5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30">
+                            <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-300 mb-1">Tailored Friction Strategy (Chapter 8)</div>
+                            <p class="text-white text-sm sm:text-base leading-relaxed font-medium">${active.strategy}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            // Attach listeners
+            document.querySelectorAll('.archetype-tab').forEach(btn => {
+                btn.addEventListener('click', () => renderPersonality(btn.dataset.id));
+            });
+        }
+
+        renderPersonality('scroller');
+
+        // --- 3. CURRICULUM & FAQ ACCORDIONS ---
+        function setupAccordion(buttonSelector, contentSelector) {
+            document.querySelectorAll(buttonSelector).forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const content = btn.nextElementSibling;
+                    const icon = btn.querySelector('svg');
+                    const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+
+                    btn.setAttribute('aria-expanded', String(!isExpanded));
+                    content.classList.toggle('hidden');
+                    if (icon) {
+                        icon.parentElement.classList.toggle('rotate-180');
+                    }
+                });
+            });
+        }
+
+        setupAccordion('.accordion-btn', '.accordion-content');
+        setupAccordion('.faq-btn', '.faq-content');
+
+        // --- 4. WHOP-STYLE CHECKOUT MODAL INTERACTION ---
+        const checkoutModal = document.getElementById('checkout-modal');
+        const openModalBtn = document.getElementById('open-checkout-modal');
+        const closeModalBtn = document.getElementById('close-checkout-modal');
+        const checkoutForm = document.getElementById('checkout-form');
+        const checkoutConfirmation = document.getElementById('checkout-confirmation');
+
+        function openCheckout() {
+            checkoutModal.classList.remove('hidden');
+            checkoutModal.classList.add('flex');
+        }
+
+        openModalBtn.addEventListener('click', openCheckout);
+
+        closeModalBtn.addEventListener('click', () => {
+            checkoutModal.classList.add('hidden');
+            checkoutModal.classList.remove('flex');
+        });
+
+        checkoutModal.addEventListener('click', (e) => {
+            if (e.target === checkoutModal) {
+                checkoutModal.classList.add('hidden');
+                checkoutModal.classList.remove('flex');
+            }
+        });
+
+        checkoutForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            checkoutConfirmation.classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
